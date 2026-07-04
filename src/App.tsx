@@ -11,29 +11,31 @@ const ESTADOS=["AC","AL","AM","AP","BA","CE","DF","ES","GO","MA","MG","MS","MT",
 // ── VIN PREFIXES ───────────────────────────────────────────────────────────
 const VIN_PREFIXES={
   "9BG":"General Motors","9BY":"General Motors","93Y":"Renault","XSZ":"BMW",
-  "9BR":"Honda","LL8":"Ventura/UTV","9BH":"Mercedes","9BD":"Fiat"
+  "9BR":"Honda","LL8":"Ventura/UTV","9BH":"Mercedes","9BD":"Fiat","9BM":"Mercedes-Benz (Truck&Bus)"
 };
 
 // ── ATAS ───────────────────────────────────────────────────────────────────
 const ATAS=[
   {id:"18-2025",num:"18/2025",sei:"31263561",fornecedor:"General Motors do Brasil Ltda.",item:2,desc:"Camioneta/SUV grande porte, caracterizada",modelo:"GM/Chevrolet Trailblazer LT 2.8L",tipo:"suv_grande",qtd:4068,valor:289017.00,vin:["9BG"],cadeados:true},
-  {id:"32-2025",num:"32/2025",sei:"31996636",fornecedor:"General Motors do Brasil Ltda.",item:1,desc:"Camioneta/SUV grande porte, caracterizada, proteção balística parcial",modelo:"GM/Chevrolet Trailblazer LT 2.8L",tipo:"suv_grande_bal",qtd:1864,valor:355230.00,vin:["9BG"],cadeados:true},
-  {id:"23-2024-4",num:"23/2024",sei:"54067841",fornecedor:"General Motors do Brasil Ltda.",item:4,desc:"Camioneta/SUV 4x4 descaracterizada — apoio operacional",modelo:"GM/Chevrolet Trailblazer LT 2.8L 156FK",tipo:"suv_grande",qtd:284,valor:280000.00,vin:["9BG"],cadeados:true},
-  {id:"23-2024-5",num:"23/2024",sei:"54067841",fornecedor:"General Motors do Brasil Ltda.",item:5,desc:"Camioneta/SUV 4x4 caracterizada — CANIL",modelo:"GM/Chevrolet Trailblazer LT 2.8L 156FK",tipo:"suv_grande_canil",qtd:291,valor:312990.00,vin:["9BG"],cadeados:true},
-  {id:"33-2025",num:"33/2025",sei:"31997010",fornecedor:"Renault do Brasil Ltda.",item:3,desc:"Camioneta/SUV médio porte, caracterizada, proteção balística parcial",modelo:"Renault/Duster 1.3 ZEN TCE",tipo:"suv_medio_bal",qtd:2204,valor:183657.24,vin:["93Y"],cadeados:true},
-  {id:"56-2025",num:"56/2025",sei:"32829008",fornecedor:"BYD do Brasil Ltda.",item:1,desc:"Veículo policial tipo Sedan, descaracterizado, proteção balística nível IIIA parcial",modelo:"BYD/King DM-i GL",tipo:"sedan_bal",qtd:2822,valor:273000.00,vin:[],cadeados:false},
-  {id:"68-2025",num:"68/2025",sei:"33284081",fornecedor:"HPE Automotores do Brasil Ltda.",item:1,desc:"Caminhonete/Pick-up, caracterizada, compartimento para detidos, proteção balística parcial",modelo:"Pick-up HPE",tipo:"pickup_bal",qtd:2481,valor:348990.00,vin:[],cadeados:true},
   {id:"20-2025-5",num:"20/2025",sei:"31143727",fornecedor:"Renault do Brasil Ltda.",item:5,desc:"Furgão caracterizado — Base Comunitária Móvel (BCM)",modelo:"Renault/Master Extra Furgão 2.3 16V L3H2",tipo:"bcm",qtd:971,valor:344772.73,vin:["93Y"],cadeados:true},
   {id:"20-2025-6",num:"20/2025",sei:"31143727",fornecedor:"Renault do Brasil Ltda.",item:6,desc:"Furgão caracterizado — Viatura Refrigerada para Transporte de Corpos (VRTC)",modelo:"Renault/Master Extra Furgão 2.3 16V L3H2",tipo:"vrtc",qtd:439,valor:336825.25,vin:["93Y"],cadeados:true},
+  {id:"23-2024-4",num:"23/2024",sei:"54067841",fornecedor:"General Motors do Brasil Ltda.",item:4,desc:"Camioneta/SUV 4x4 descaracterizada — apoio operacional",modelo:"GM/Chevrolet Trailblazer LT 2.8L 156FK",tipo:"suv_grande",qtd:284,valor:280000.00,vin:["9BG"],cadeados:true},
+  {id:"23-2024-5",num:"23/2024",sei:"54067841",fornecedor:"General Motors do Brasil Ltda.",item:5,desc:"Camioneta/SUV 4x4 caracterizada — CANIL",modelo:"GM/Chevrolet Trailblazer LT 2.8L 156FK",tipo:"suv_grande_canil",qtd:291,valor:312990.00,vin:["9BG"],cadeados:true},
+  {id:"25-2024-18",num:"25/2024",sei:"54067863",fornecedor:"De Nigris Distribuidora de Veículos Ltda.",item:18,desc:"Caminhão VUC descaracterizado — apoio operacional",modelo:"Mercedes-Benz/Accelo 817",tipo:"caminhao",qtd:121,valor:477400.00,vin:["9BH"],cadeados:false},
+  {id:"25-2024-20",num:"25/2024",sei:"54067863",fornecedor:"De Nigris Distribuidora de Veículos Ltda.",item:20,desc:"Guincho caracterizado",modelo:"Mercedes-Benz/Accelo 1017",tipo:"caminhao",qtd:117,valor:619900.00,vin:["9BH"],cadeados:false},
+  {id:"32-2025",num:"32/2025",sei:"31996636",fornecedor:"General Motors do Brasil Ltda.",item:1,desc:"Camioneta/SUV grande porte, caracterizada, proteção balística parcial",modelo:"GM/Chevrolet Trailblazer LT 2.8L",tipo:"suv_grande_bal",qtd:1864,valor:355230.00,vin:["9BG"],cadeados:true},
+  {id:"33-2025",num:"33/2025",sei:"31997010",fornecedor:"Renault do Brasil Ltda.",item:3,desc:"Camioneta/SUV médio porte, caracterizada, proteção balística parcial",modelo:"Renault/Duster 1.3 ZEN TCE",tipo:"suv_medio_bal",qtd:2204,valor:183657.24,vin:["93Y"],cadeados:true},
   {id:"34-2025",num:"34/2025",sei:"31997023",fornecedor:"BMW Manufacturing",item:4,desc:"Motocicleta 850cc, caracterizada",modelo:"BMW F 900 GS",tipo:"moto",qtd:803,valor:99490.00,vin:["XSZ"],cadeados:false},
+  {id:"35-2025",num:"35/2025",sei:"32075665",fornecedor:"Stellantis Automóveis Brasil Ltda.",item:3,desc:"Caminhonete/Pick-up, caracterizada, Auto Salvamento (AS)",modelo:"FIAT/Titano Volcano Turbodiesel AT 4x4",tipo:"pickup_as",qtd:1200,valor:295700.00,vin:["9BD"],cadeados:false},
+  {id:"39-2024",num:"39/2024",sei:"29374186",fornecedor:"Mitren — Sistemas e Montagens Veiculares S.A.",item:3,desc:"Veículo Auto Bomba Tanque Florestal 4x4 (ABTF), caracterizado",modelo:"ABTF Mitren",tipo:"abtf",qtd:134,valor:null,vin:[],cadeados:false},
+  {id:"49-2024",num:"49/2024",sei:"29971056",fornecedor:"Mitren — Sistemas e Montagens Veiculares S.A.",item:1,desc:"Veículo Auto Bomba Tanque e Salvamento (ABTS) Tipo 1, caracterizado",modelo:"ABTS Mitren",tipo:"abts",qtd:206,valor:2439990.00,vin:[],cadeados:false},
+  {id:"50-2024",num:"50/2024",sei:"29984084",fornecedor:"Triel-HT Industrial e Participações S/A",item:2,desc:"Veículo Auto Bomba Tanque e Salvamento (ABTS) Tipo 2, caracterizado",modelo:"Mercedes-Benz Atego 1733 / Triel-HT",tipo:"abts2",qtd:145,valor:1697800.00,vin:["9BM"],cadeados:false},
+  {id:"56-2025",num:"56/2025",sei:"32829008",fornecedor:"BYD do Brasil Ltda.",item:1,desc:"Veículo policial tipo Sedan, descaracterizado, proteção balística nível IIIA parcial",modelo:"BYD/King DM-i GL",tipo:"sedan_bal",qtd:2822,valor:273000.00,vin:[],cadeados:false},
   {id:"58-2025",num:"58/2025",sei:"32915821",fornecedor:"Pernambuco Motos Ltda.",item:1,desc:"Motocicleta 300cc, caracterizada (Região Sul/Sudeste/CO/NE)",modelo:"Honda/Sahara 300 Standard",tipo:"moto",qtd:1539,valor:49390.00,vin:["9BR"],cadeados:false},
   {id:"61-2025",num:"61/2025",sei:"33127947",fornecedor:"Pernambuco Motos Ltda.",item:2,desc:"Motocicleta 300cc, caracterizada (Região Norte)",modelo:"Honda/Sahara 300 Standard",tipo:"moto",qtd:334,valor:51900.00,vin:["9BR"],cadeados:false},
   {id:"65-2025-1",num:"65/2025",sei:"33211874",fornecedor:"Comfort Indústria e Comércio Ltda.",item:1,desc:"Quadriciclo, caracterizado",modelo:"Ventura/500 PRO MAX",tipo:"quadriciclo",qtd:570,valor:53500.00,vin:[],cadeados:false},
   {id:"65-2025-2",num:"65/2025",sei:"33211874",fornecedor:"Comfort Indústria e Comércio Ltda.",item:2,desc:"Utilitário Multitarefa (UTV), caracterizado",modelo:"Ventura/LH800",tipo:"utv",qtd:464,valor:190000.00,vin:["LL8"],cadeados:false},
-  {id:"25-2024-18",num:"25/2024",sei:"54067863",fornecedor:"De Nigris Distribuidora de Veículos Ltda.",item:18,desc:"Caminhão VUC descaracterizado — apoio operacional",modelo:"Mercedes-Benz/Accelo 817",tipo:"caminhao",qtd:121,valor:477400.00,vin:["9BH"],cadeados:false},
-  {id:"25-2024-20",num:"25/2024",sei:"54067863",fornecedor:"De Nigris Distribuidora de Veículos Ltda.",item:20,desc:"Guincho caracterizado",modelo:"Mercedes-Benz/Accelo 1017",tipo:"caminhao",qtd:117,valor:619900.00,vin:["9BH"],cadeados:false},
-  {id:"39-2024",num:"39/2024",sei:"29374186",fornecedor:"Mitren — Sistemas e Montagens Veiculares S.A.",item:3,desc:"Veículo Auto Bomba Tanque Florestal 4x4 (ABTF), caracterizado",modelo:"ABTF Mitren",tipo:"abtf",qtd:134,valor:null,vin:[],cadeados:false},
-  {id:"49-2024",num:"49/2024",sei:"29971056",fornecedor:"Mitren — Sistemas e Montagens Veiculares S.A.",item:1,desc:"Veículo Auto Bomba Tanque e Salvamento (ABTS) Tipo 1, caracterizado",modelo:"ABTS Mitren",tipo:"abts",qtd:206,valor:2439990.00,vin:[],cadeados:false},
+  {id:"68-2025",num:"68/2025",sei:"33284081",fornecedor:"HPE Automotores do Brasil Ltda.",item:1,desc:"Caminhonete/Pick-up, caracterizada, compartimento para detidos, proteção balística parcial",modelo:"Pick-up HPE",tipo:"pickup_bal",qtd:2481,valor:348990.00,vin:[],cadeados:true},
 ];
 
 // ── SEÇÕES COMUNS ─────────────────────────────────────────────────────────
@@ -154,6 +156,29 @@ const SEC_DOCS_BASE=(cadeados=false)=>[
   {cod:"80",label:"Lataria em geral"},
 ];
 const SEC_COMB=[{cod:"C01",label:"Tanque de combustível — TR exige TANQUE CHEIO"}];
+const SEC_COMB_ARLA=[...SEC_COMB,{cod:"C02",label:"Tanque de ARLA 32 — TR exige TANQUE CHEIO"}];
+// Bloco idêntico nos dois documentos oficiais SENASP de recepção (Orientação TRP ABTS Tipo 2 e Modelo ABTF) —
+// mesma ordem, mesma redação. Extraído uma única vez para não haver 2 cópias que possam divergir com o tempo.
+const SEC_VEICULO_GENERICO_SENASP=[
+  {cod:"VG-01",label:"Ar-condicionado / Ventilação"},
+  {cod:"VG-02",label:"Aparelho de rádio original / Kit multimídia"},
+  {cod:"VG-03",label:"Pisca-alerta — Esq / Dir"},
+  {cod:"VG-04",label:"Retrovisor — Esq / Dir / Interno"},
+  {cod:"VG-05",label:"Buzina"},
+  {cod:"VG-06",label:"Cintos de segurança dianteiros — Esq / Dir"},
+  {cod:"VG-07",label:"Para-choque — Dianteiro / Traseiro"},
+  {cod:"VG-08",label:"Parabrisa — Dianteiro / Traseiro"},
+  {cod:"VG-09",label:"Porta dianteira — Esq / Dir"},
+  {cod:"VG-10",label:"Porta traseira — Esq / Dir"},
+  {cod:"VG-11",label:"Painel interno — Ponteiros / Lâmpadas indicadoras"},
+  {cod:"VG-12",label:"Sistema de freio — Pastilhas / Discos"},
+  {cod:"VG-13",label:"Motor — Grade protetora do cárter"},
+  {cod:"VG-14",label:"Nível — Óleo motor / Líquido de arrefecimento"},
+  {cod:"VG-15",label:"Nível — Fluido de freio / Água do limpador de parabrisa"},
+  {cod:"VG-16",label:"Filtro — Combustível / Óleo motor / Ar motor"},
+  {cod:"VG-17",label:"Bateria original"},
+  {cod:"VG-18",label:"Vidro lateral dianteiro — Esq / Dir"},
+];
 
 // ── MONTAGEM DE SEÇÕES POR TIPO ────────────────────────────────────────────
 const montarSecoes=(tipo,cadeados=false)=>{
@@ -237,7 +262,7 @@ const montarSecoes=(tipo,cadeados=false)=>{
       {id:"fluidos",label:"🔧 Fluidos e Motor",itens:[...SEC_FLUIDOS,{cod:"PC01b",label:"Protetor cárter / câmbio / transferência — condição e fixação"}]},
       {id:"eletrico",label:"⚡ Elétrico / Sinalização",itens:[{cod:"68b",label:"Ar-condicionado — frio/quente / desembaçante"},{cod:"69",label:"Kit multimídia / GPS / CarPlay / Android Auto / Câmera de ré integrada"},{cod:"71a",label:"Sensor de estacionamento traseiro"},{cod:"72",label:"Buzina"},{cod:"73",label:"Esguichadores — Esq / Dir"},{cod:"74",label:"Palhetas — Esq / Dir"},{cod:"75",label:"Chave — Original / Reserva"}]},
       {id:"docs",label:"📄 Documentação e Kit",itens:SEC_DOCS_COMPLETO},
-      {id:"comb",label:"⛽ Combustível — Autonomia ≥ 750km rodovia",itens:SEC_COMB},
+      {id:"comb",label:"⛽ Combustível — Autonomia ≥ 750km rodovia + ARLA",itens:SEC_COMB_ARLA},
     ];
   }
   if(tipo==="bcm"){
@@ -253,7 +278,7 @@ const montarSecoes=(tipo,cadeados=false)=>{
       {id:"rodagem",label:"🔶 Rodagem",itens:[{cod:"58",label:"Rodas e estepe originais de fábrica"},{cod:"59",label:"Kit ferramentas"},{cod:"60",label:"Macaco"},{cod:"61",label:"Triângulo"}]},
       {id:"fluidos",label:"🔧 Fluidos e Motor",itens:SEC_FLUIDOS},
       {id:"docs",label:"📄 Documentação e Kit",itens:docsBcm},
-      {id:"comb",label:"⛽ Combustível",itens:SEC_COMB},
+      {id:"comb",label:"⛽ Combustível — TR exige ARLA cheio",itens:SEC_COMB_ARLA},
     ];
   }
   // VRTC, moto, quadriciclo, utv, caminhao, abtf, abts (simplified for space)
@@ -270,7 +295,7 @@ const montarSecoes=(tipo,cadeados=false)=>{
       {id:"rodagem",label:"🔶 Rodagem",itens:[{cod:"58",label:"Rodas e estepe — pneu All-Terrain"},{cod:"59",label:"Kit ferramentas"},{cod:"60",label:"Macaco"},{cod:"61",label:"Triângulo"}]},
       {id:"fluidos",label:"🔧 Fluidos e Motor",itens:SEC_FLUIDOS},
       {id:"docs",label:"📄 Documentação e Kit",itens:SEC_DOCS_COMPLETO},
-      {id:"comb",label:"⛽ Combustível — Tanque ≥ 70L",itens:SEC_COMB},
+      {id:"comb",label:"⛽ Combustível — Tanque ≥ 70L + ARLA cheio",itens:SEC_COMB_ARLA},
     ];
   }
   if(tipo==="moto"){
@@ -283,6 +308,163 @@ const montarSecoes=(tipo,cadeados=false)=>{
       {id:"equip-m",label:"🎒 Equipamentos / Caracterização",itens:[{cod:"M28",label:"Baú lateral — Esq / Dir (quando aplicável)"},{cod:"M29",label:"Bauleto traseiro (quando aplicável)"},{cod:"M31",label:"Grafismo / plotagem conforme identidade visual"},{cod:"M32",label:"Cabo de transmissão (chupeta bateria)"}]},
       {id:"docs",label:"📄 Documentação e Kit",itens:docsMoto},
       {id:"comb",label:"⛽ Combustível",itens:SEC_COMB},
+    ];
+  }
+  if(tipo==="pickup_as"){
+    const docsAS=[{cod:"76",label:"Documentação veicular / CRLV"},{cod:"77",label:"Manual do usuário"},{cod:"78",label:"Cor conforme código Pantone (Vermelho RAL 3024 ou ALPINE)"},{cod:"79",label:"Adesivos / grafismo institucional",defeso:true},{cod:"80",label:"Lataria em geral"},{cod:"KA01",label:"Pasta couro sintético c/ brasão"},{cod:"KA02",label:"Cabo de transmissão (chupeta bateria) 300A / 3m / seção 25mm² em bolsa preta com emblema"},{cod:"KA03",label:"Par de luvas malha G"}];
+    return[
+      {id:"frente",label:"🔵 Frente",itens:[{cod:"01",label:"Farol dianteiro LED — Esq / Dir"},{cod:"02",label:"Farol DLR diurno — Esq / Dir"},{cod:"03",label:"Farol de neblina / milha — Esq / Dir"},{cod:"AS01",label:"Para-choque de impulsão (quebra-mato) com grade de proteção dos faróis — cor preta semi-brilhante"},{cod:"AS02",label:"Engate/gancho para reboque dianteiro com certificação INMETRO (NBR ISO 3853)"},{cod:"06",label:"Parabrisa dianteiro"},{cod:"07",label:"Paralama dianteiro — Esq / Dir"},{cod:"08",label:"Capô"},{cod:"09",label:"Grade protetora do carter / caixa de câmbio / caixa de transferência"}]},
+      {id:"lat-esq",label:"🟡 Lateral Esquerda",itens:[{cod:"10",label:"Retrovisor esquerdo com comando elétrico"},{cod:"11",label:"Porta dianteira esquerda"},{cod:"12",label:"Porta traseira esquerda"},{cod:"13",label:"Vidro lateral dianteiro esquerdo (elétrico)"},{cod:"14",label:"Vidro lateral traseiro esquerdo (elétrico)"},{cod:"15",label:"Paralama traseiro esquerdo"},{cod:"AS03",label:"Estribo lateral esquerdo — perfil aço extrudado c/ chapa antiderrapante, fixado no chassi"},ITEM_FITA_REF_ESQ,ITEM_PLOT_ESQ]},
+      {id:"lat-dir",label:"🟢 Lateral Direita",itens:[{cod:"18",label:"Retrovisor direito com comando elétrico"},{cod:"19",label:"Porta dianteira direita"},{cod:"20",label:"Porta traseira direita"},{cod:"21",label:"Vidro lateral dianteiro direito (elétrico)"},{cod:"22",label:"Vidro lateral traseiro direito (elétrico)"},{cod:"23",label:"Paralama traseiro direito"},{cod:"AS04",label:"Estribo lateral direito — perfil aço extrudado c/ chapa antiderrapante, fixado no chassi"},ITEM_FITA_REF_DIR,ITEM_PLOT_DIR]},
+      {id:"traseira",label:"🔴 Traseira",itens:[{cod:"26",label:"Break light"},{cod:"27",label:"Lanterna traseira — Esq / Dir"},{cod:"AS05",label:"Engate removível para reboque traseiro com ligações elétricas (Resolução CONTRAN 937/2022)"},{cod:"33",label:"Sinalizador sonoro (sirene)"},{cod:"34",label:"Sinalizador visual — Strobo / Giroflex"},{cod:"FRT",label:"Fita adesiva refletiva — traseira"},{cod:"35",label:"Plotagem — tampa traseira"}]},
+      {id:"interior",label:"⚪ Interior — Cabine",itens:[{cod:"36",label:"Retrovisor interno"},{cod:"37",label:"Pisca-alerta — Esq / Dir"},{cod:"38",label:"Painel — Ponteiros / Lâmpadas indicadoras"},{cod:"39",label:"Botão controle de estabilidade (ESP)"},{cod:"40",label:"Botão bloqueio diferencial traseiro"},{cod:"41",label:"Controle automático de descida (HDC) / Assistente de rampa (HSA)"},{cod:"43",label:"Câmbio automático 6 marchas"},{cod:"44",label:"Cintos dianteiros — Esq / Dir"},{cod:"45",label:"Cintos traseiros — Esq / Centro / Dir"},{cod:"46",label:"Estofamento em couro"},{cod:"47",label:"Airbags (6) — frontais / laterais / cortina — verificação visual"},{cod:"69",label:"Kit multimídia 10\" GPS / Rádio AM-FM / USB / Bluetooth / Carplay / Android Auto / Câmera de ré"},{cod:"AS06",label:"Rack de teto (original ou homologado, sem furos no teto)"},{cod:"AS07",label:"Alarme antifurto original de fábrica"},{cod:"AS08",label:"Ar-condicionado com função desembaçante"}]},
+      {id:"as-capota",label:"🔶 Compartimento de Carga — Capota e Caçamba",itens:[{cod:"AS09",label:"Capota especial de fibra de vidro — portas laterais e traseira com dobradiças reforçadas e travas duplas"},{cod:"AS10",label:"Molas a gás (2 por porta) sustentando as portas laterais e traseira da capota"},{cod:"AS11",label:"Janelas de vidro na porta traseira e lado oposto da capota"},{cod:"AS12",label:"Luminárias LED internas no teto da capota (≥ 2) com chave liga/desliga pela porta traseira"},{cod:"AS13",label:"Vedação total da capota contra água e poeira"},{cod:"AS14",label:"Capota pintada na mesma cor do veículo"},{cod:"AS15",label:"Revestimento interno da caçamba (laterais, fundo, tampa traseira) em alumínio lavrado ≥ 2,2mm"},{cod:"AS16",label:"Gaveta deslizante sobre trilhos com sistema de travamento — cobre toda a dimensão do assoalho"},{cod:"AS17",label:"Assoalho da caçamba revestido com poliuretano/poliuréia ≥ 2mm (sob a gaveta)"},{cod:"AS18",label:"Suporte no teto da capota para escada extensível 4m, prancha longa e maca cesto de salvamento"},{cod:"AS19",label:"Tampa traseira original revestida internamente em alumínio lavrado ≥ 2mm e externamente em poliuréia"}]},
+      {id:"rodagem",label:"🔶 Rodagem",itens:[{cod:"58",label:"Rodas liga-leve 17\" escurecidas + pneus All-Terrain 265/65 R17 — Esq / Dir / Estepe"},{cod:"59",label:"Kit ferramentas — Chave de roda / Haste estepe"},{cod:"60",label:"Macaco"},{cod:"61",label:"Triângulo"}]},
+      {id:"fluidos",label:"🔧 Fluidos e Motor",itens:SEC_FLUIDOS},
+      {id:"docs",label:"📄 Documentação e Kit",itens:docsAS},
+      {id:"comb",label:"⛽ Combustível — Tanque cheio (80L)",itens:SEC_COMB},
+    ];
+  }
+  if(tipo==="caminhao"){
+    // Isolado do bucket genérico para que ARLA não vaze para quadriciclo/UTV (não-diesel), que continuam no default.
+    // Conteúdo G01-G12 ainda é o genérico raso — Mercedes-Benz Accelo segue SEM checklist técnico próprio. Pendência em aberto.
+    const docsCam=[{cod:"76",label:"Documentação veicular / CRLV"},{cod:"77",label:"Manual do usuário"},{cod:"79",label:"Adesivos / grafismo institucional",defeso:true},{cod:"80",label:"Lataria / estrutura em geral"},{cod:"KA01",label:"Pasta couro sintético c/ brasão"},{cod:"KA02",label:"Cabo de transmissão (chupeta bateria) 300A / 3m / seção 25mm² em bolsa preta com emblema"},{cod:"KA03",label:"Par de luvas malha G"}];
+    return[
+      {id:"estrutura",label:"🔵 Estrutura Geral",itens:[{cod:"G01",label:"Carroceria / estrutura — condição geral"},{cod:"G02",label:"Pintura / grafismo"},{cod:"G03",label:"Implemento / equipamento específico — condição e funcionamento"}]},
+      {id:"sinalizacao",label:"⚡ Sinalização / Elétrico",itens:[{cod:"G04",label:"Farol dianteiro"},{cod:"G05",label:"Lanterna traseira"},{cod:"G06",label:"Sinalizador sonoro (sirene)"},{cod:"G07",label:"Sinalizador visual"},{cod:"G08",label:"Bateria"}]},
+      {id:"rodagem",label:"🔶 Rodagem",itens:[{cod:"G09",label:"Pneus — todos os eixos"},{cod:"G10",label:"Estepe"},{cod:"G11",label:"Macaco"},{cod:"G12",label:"Triângulo"}]},
+      {id:"fluidos",label:"🔧 Fluidos e Motor",itens:SEC_FLUIDOS},
+      {id:"docs",label:"📄 Documentação e Kit",itens:docsCam},
+      {id:"comb",label:"⛽ Combustível — TR exige ARLA cheio",itens:SEC_COMB_ARLA},
+    ];
+  }
+  if(tipo==="abtf"){
+    // Fonte: documento oficial "LISTA DE MATERIAIS QUE ACOMPANHAM A VIATURA — MODELO: ABTF" (44 itens,
+    // numeração Ord original 1-44 sem furos — preservada como código, ao contrário do ABTS Tipo 2).
+    // Estrutural (tanque, motobomba florestal, sistema de aspersão cabine/pneus, snorkel, console) segue
+    // FORA de escopo desta rodada — é um levantamento próprio a partir do ETP, do mesmo porte do que foi
+    // feito para ABTS, e ainda não foi calibrado com o fiscal. Pendência em aberto, deliberada.
+    // AF-07/08/09/10 são documentos de papel (manual, certificados), não itens físicos — mantidos junto
+    // aos demais docs. AF-22 mantido como item único (não desdobrado nas 12 ferramentas do Anexo do documento).
+    const docsAbtf=[...SEC_DOCS_COMPLETO,
+      {cod:"AF-07",label:"Manual de operação e manutenção da viatura"},
+      {cod:"AF-08",label:"Certificado de teste da bomba"},
+      {cod:"AF-09",label:"Manual de controle de revisões"},
+      {cod:"AF-10",label:"Certificado de garantia"},
+    ];
+    return[
+      {id:"kit-embarque",label:"🧰 Kit de Embarque",itens:[
+        {cod:"AF-01",label:"Chave de ignição, chave do tanque diesel e chave do tanque ARLA (2 jogos)"},
+        {cod:"AF-02",label:"Extintor"},
+        {cod:"AF-03",label:"Macaco"},
+        {cod:"AF-04",label:"Chave de roda com alavanca"},
+        {cod:"AF-05",label:"Tacógrafo digital — exigência legal (CTB art. 105, II)"},
+        {cod:"AF-06",label:"Pneu estepe"},
+        {cod:"AF-11",label:"Pino de reboque dianteiro"},
+        {cod:"AF-12",label:"Aro sobressalente"},
+      ]},
+      {id:"combate-incendio-florestal",label:"🌲 Equipamento de Combate a Incêndio Florestal",itens:[
+        {cod:"AF-13",label:"Mangote de sucção, 3m, Ø 63mm, conexão Storz em latão (2 unidades)"},
+        {cod:"AF-14",label:"Soprador a combustão"},
+        {cod:"AF-15",label:"Esguicho regulável para jato sólido e neblina (2 unidades)"},
+        {cod:"AF-16",label:"Mangueira de incêndio 38mm (1½\"), 20m (4 unidades)"},
+        {cod:"AF-17",label:"Redução Storz 2½\" para 1½\" (2 unidades)"},
+        {cod:"AF-18",label:"Adaptador rosca fêmea para Storz 2½\" (2 unidades)"},
+        {cod:"AF-19",label:"Motobomba para combate a incêndio florestal — presença do equipamento"},
+        {cod:"AF-20",label:"Batedor / abafador de fogo (5 unidades)"},
+        {cod:"AF-21",label:"Queimador para fogo controlado (2 unidades)"},
+        {cod:"AF-22",label:"Caixa de ferramentas completa (12 itens — ver especificação do documento)"},
+        {cod:"AF-23",label:"McLeod — rastelo e enxada (5 unidades)"},
+        {cod:"AF-24",label:"Escada retrátil, 2,8m a 3,5m"},
+        {cod:"AF-25",label:"Ralo para mangote 2½\" com conexão Storz em latão"},
+        {cod:"AF-26",label:"Bandeira do Brasil — ilhoses traseiros"},
+      ]},
+      {id:"verificacao-veicular",label:"🚒 Verificação Veicular",itens:SEC_VEICULO_GENERICO_SENASP},
+      {id:"docs",label:"📄 Documentação e Kit",itens:docsAbtf},
+      {id:"comb",label:"⛽ Combustível — TR exige ARLA cheio",itens:SEC_COMB_ARLA},
+    ];
+  }
+  if(tipo==="abts"||tipo==="abts2"){
+    // Estrutura ÚNICA compartilhada entre ABTS Tipo 1 e Tipo 2, por decisão do fiscal (ETP 37/2024 confirma
+    // que a especificação técnica do Tipo 2 é "conforme descrição técnica do ABTS Tipo 1", com deltas apenas
+    // em garantia/prazo/protótipo — não em tanque/bomba/cabine/sinalização).
+    //
+    // ITENS "ETP-xx": levantamento próprio a partir do ETP 37/2024, filtrado para APENAS o que é verificável
+    // visual/funcionalmente na recepção sem instrumento de bancada ou fonte de água (testes de vazão, pressão,
+    // sobrecarga, vácuo etc. já são feitos na etapa de protótipo em fábrica — TR 38/2024, "Das Etapas de
+    // Aprovação" — e não são reproduzidos aqui). São marcados naoBloqueante:true por decisão do fiscal:
+    // servem para registro fotográfico/observação e NÃO entram na lista de pendências que trava o status da
+    // viatura nem a assinatura do TRP. ATENÇÃO: esta exclusão vale para ESTE app; se a geração do documento
+    // TRP (fora deste arquivo) também lê pendências de forma independente, a mesma exclusão precisa ser
+    // replicada lá.
+    //
+    // ITENS "AK-xx": kit de acessórios/equipamentos de combate a incêndio. Fonte: ORIENTAÇÃO DO TRP - VIATURA
+    // ABTS Tipo 2 (SEI 27322488), REUTILIZADA também para o Tipo 1 por decisão do fiscal ("são bem parecidos"),
+    // na ausência de documento equivalente específico do Tipo 1. Caso o documento do Tipo 1 apareça e divirja
+    // do Tipo 2 neste kit, esta seção deixa de ser válida para um dos dois tipos e precisa ser desdobrada.
+    // AK-10/AK-12 são dois esguichos distintos (1 e 3 unidades) — confirmado pelo fiscal, não é duplicidade.
+    const ROTULO_ABTS={abts:"ABTS Tipo 1",abts2:"ABTS Tipo 2"}[tipo];
+    const docsAbts=[...SEC_DOCS_COMPLETO,
+      {cod:"ETP-18",label:"Grafismo — cor vermelha padrão CBM conforme código Pantone (verificação visual)",naoBloqueante:true},
+      {cod:"ETP-19",label:"Bandeira do Brasil instalada nos ilhoses traseiros",naoBloqueante:true},
+    ];
+    return[
+      {id:"tanque-hidraulico",label:`🔵 Tanque / Hidráulico — ${ROTULO_ABTS}`,itens:[
+        {cod:"ETP-01",label:"Tampa de enchimento do tanque — fecha e veda",naoBloqueante:true},
+        {cod:"ETP-02",label:"Tomadas Storz 2½\" de abastecimento (dianteira e traseira) — presença e rosca",naoBloqueante:true},
+        {cod:"ETP-03",label:"Indicador de nível do tanque — luz acende",naoBloqueante:true},
+        {cod:"ETP-04",label:"Dreno do tanque — tampão/válvula presente",naoBloqueante:true},
+      ]},
+      {id:"painel-comando",label:`🔧 Painel de Comando da Bomba — ${ROTULO_ABTS}`,itens:[
+        {cod:"ETP-05",label:"Manômetro e vacuômetro no painel — presentes e legíveis",naoBloqueante:true},
+        {cod:"ETP-06",label:"Válvulas do painel identificadas em português (etiquetas legíveis)",naoBloqueante:true},
+        {cod:"ETP-07",label:"Admissões e expedições da bomba — abrem e fecham manualmente",naoBloqueante:true},
+        {cod:"ETP-08",label:"Bomba de escorva — equipamento instalado (sem teste de funcionamento — requer fonte de água)",naoBloqueante:true},
+      ]},
+      {id:"cabine-abts",label:`⚪ Cabine — ${ROTULO_ABTS}`,itens:[
+        {cod:"ETP-09",label:"Bancos traseiros — cinto de segurança retrátil 3 pontos",naoBloqueante:true},
+        {cod:"ETP-10",label:"Encostos com acoplamento para cilindro de respiração",naoBloqueante:true},
+        {cod:"ETP-11",label:"Ar-condicionado da cabine — liga e resfria",naoBloqueante:true},
+        {cod:"ETP-12",label:"Vidros elétricos traseiros — sobem e descem",naoBloqueante:true},
+      ]},
+      {id:"sinalizacao-guincho",label:`🚨 Sinalização / Guincho — ${ROTULO_ABTS}`,itens:[
+        {cod:"ETP-13",label:"Torres de iluminação manuais (2) — sobem, travam e acendem",naoBloqueante:true},
+        {cod:"ETP-14",label:"Holofotes traseiros dirigíveis — giram e acendem",naoBloqueante:true},
+        {cod:"ETP-15",label:"Sinaleiras de segurança LED (laterais/traseiras) — acendem nas cores especificadas",naoBloqueante:true},
+        {cod:"ETP-16",label:"Canhão monitor — movimenta via joystick (vertical/horizontal)",naoBloqueante:true},
+        {cod:"ETP-17",label:"Guincho elétrico — cabo/gancho/trava presentes; motor aciona no controle remoto",naoBloqueante:true},
+      ]},
+      {id:"kit-embarque",label:"🧰 Kit de Embarque",itens:[
+        {cod:"AK-01",label:"Chave de ignição, chave do tanque diesel e chave do tanque ARLA"},
+        {cod:"AK-02",label:"Extintor"},
+        {cod:"AK-03",label:"Macaco"},
+        {cod:"AK-04",label:"Jogo de chave de roda"},
+        {cod:"AK-05",label:"Triângulo"},
+        {cod:"AK-06",label:"Pneu estepe"},
+        {cod:"AK-07",label:"Manual de implementação"},
+        {cod:"AK-08",label:"Mangote de sucção (2 unidades)"},
+        {cod:"AK-09",label:"Ralo de fundo de poço"},
+      ]},
+      {id:"combate-incendio",label:"🔥 Equipamento de Combate a Incêndio",itens:[
+        {cod:"AK-10",label:"Esguicho regulável pistola 1.1/2 pol Storz RB101 ref. 279570 (1 unidade)"},
+        {cod:"AK-11",label:"Caixote plástico industrial 418,8x314,1x318mm modelo CN4332 cinza (11 unidades)"},
+        {cod:"AK-12",label:"Esguicho regulável pistola 1.1/2 pol Storz RB101 ref. 279570 (3 unidades)"},
+        {cod:"AK-13",label:"Chave de mangueira Storz em latão 1.1/2 x 2.1/2 pol (2 unidades)"},
+        {cod:"AK-14",label:"Conexão redução latão cromado 2.1/2 x 1.1/2 pol Storz (2 unidades)"},
+        {cod:"AK-15",label:"Adaptador Storz latão 2.1/2 pol cromado rosca fêmea 11 f.p.p. (2 unidades)"},
+        {cod:"AK-16",label:"Chave hidrante bronze/latão 1,2m c/ redução de 30x30 para 20x20mm"},
+        {cod:"AK-17",label:"Derivante em latão entrada 2.1/2 pol x 2 saídas de 1.1/2 pol c/ válvula (2 unidades)"},
+        {cod:"AK-18",label:"Mangueira de incêndio tipo 4, Ø 2.1/2 pol, conexão Storz, 15m (4 unidades)"},
+        {cod:"AK-19",label:"Mangueira de incêndio tipo 4, Ø 1.1/2 pol, conexão Storz, 15m (8 unidades)"},
+        {cod:"AK-20",label:"Escada alongável em fibra de vidro, 2 lances, 7m aberta"},
+        {cod:"AK-21",label:"Patesca para o guincho"},
+        {cod:"AK-22",label:"Extintor de incêndio tipo CO₂ 6kg"},
+        {cod:"AK-23",label:"Extintor de incêndio PQS tipo ABC 12kg"},
+        {cod:"AK-24",label:"Cone de sinalização PVC laranja/branco 750x400x400mm (6 unidades)"},
+      ]},
+      {id:"verificacao-veicular",label:"🚒 Verificação Veicular",itens:SEC_VEICULO_GENERICO_SENASP},
+      {id:"docs",label:"📄 Documentação e Kit",itens:docsAbts},
+      {id:"comb",label:"⛽ Combustível — TR exige ARLA cheio",itens:SEC_COMB_ARLA},
     ];
   }
   // Default genérico para demais tipos
@@ -317,7 +499,16 @@ const st={
 
 // ── UTILS ──────────────────────────────────────────────────────────────────
 function compressImg(file,maxW=900){return new Promise(res=>{const img=new Image(),url=URL.createObjectURL(file);img.onload=()=>{const sc=Math.min(1,maxW/img.width);const c=document.createElement("canvas");c.width=img.width*sc;c.height=img.height*sc;c.getContext("2d").drawImage(img,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",.72));URL.revokeObjectURL(url);};img.src=url;});}
-function statusViatura(r){const v=Object.values(r);const i=v.filter(x=>x.cia==="I").length;const a=v.filter(x=>x.cia==="A").length;if(a>0)return{label:"❌ Reprovada",color:RED,bg:RED2};if(i>0)return{label:"⚠️ Aprovada com ressalvas",color:AMBER,bg:AMBER2};return{label:"✅ Aprovada",color:GREEN,bg:GREEN2};}
+function statusViatura(r,secoes){
+  const naoBlq=new Set();
+  if(secoes)secoes.forEach(s=>s.itens.forEach(it=>{if(it.naoBloqueante)naoBlq.add(it.cod);}));
+  const entries=Object.entries(r).filter(([cod])=>!naoBlq.has(cod));
+  const i=entries.filter(([,x])=>x.cia==="I").length;
+  const a=entries.filter(([,x])=>x.cia==="A").length;
+  if(a>0)return{label:"❌ Reprovada",color:RED,bg:RED2};
+  if(i>0)return{label:"⚠️ Aprovada com ressalvas",color:AMBER,bg:AMBER2};
+  return{label:"✅ Aprovada",color:GREEN,bg:GREEN2};
+}
 function vinOk(chassi,ata){if(!ata?.vin?.length)return true;return ata.vin.some(p=>chassi.toUpperCase().startsWith(p));}
 function getChassiIdx(){try{return JSON.parse(localStorage.getItem("sfc_chassi_idx")||"{}");}catch{return {};}}
 function saveChassiIdx(idx){localStorage.setItem("sfc_chassi_idx",JSON.stringify(idx));}
@@ -352,6 +543,7 @@ export default function App(){
   const[loteSet,setLoteSet]=useState(new Set());const[loteDe,setLoteDe]=useState(hoje);const[loteAte,setLoteAte]=useState(hoje);
   const[offlineAlert,setOfflineAlert]=useState(!navigator.onLine);
   const[qrMode,setQrMode]=useState(null);
+  const[editandoKey,setEditandoKey]=useState(null);
   const qrRef=useRef(null);const qrStream=useRef(null);const qrInterval=useRef(null);
   const toastTimer=useRef(null);
 
@@ -383,21 +575,57 @@ export default function App(){
   // QR CODE
   const startQR=useCallback((mode)=>{
     setQrMode(mode);
-    navigator.mediaDevices.getUserMedia({video:{facingMode:"environment"}})
+    navigator.mediaDevices.getUserMedia({video:{facingMode:"environment",width:{ideal:1280},height:{ideal:720}}})
       .then(stream=>{
         qrStream.current=stream;
         const v=qrRef.current;if(!v)return;
-        v.srcObject=stream;v.play();
-        qrInterval.current=setInterval(()=>{
-          if(!v||v.readyState!==v.HAVE_ENOUGH_DATA)return;
-          const c=document.createElement("canvas");c.width=v.videoWidth;c.height=v.videoHeight;
-          c.getContext("2d").drawImage(v,0,0,c.width,c.height);
-          // Simple QR detection via jsQR if loaded
-          try{
-            const img=c.getContext("2d").getImageData(0,0,c.width,c.height);
-            if(window.jsQR){const code=window.jsQR(img.data,img.width,img.height);if(code){const val=code.data.trim().toUpperCase();if(mode==="busca"){setBuscaChassi(val);}else{setDadosV(d=>({...d,chassi:val}));}showToast("✅ Chassi: "+val);stopQR();}}
-          }catch(e){}
-        },300);
+        v.srcObject=stream;
+        v.onloadedmetadata=()=>{ v.play(); };
+
+        const iniciarDeteccao=()=>{
+          // BarcodeDetector nativo (Safari iOS 17+ / Chrome Android)
+          if("BarcodeDetector" in window){
+            const detector=new (window as any).BarcodeDetector({formats:["qr_code","code_128","data_matrix","ean_13","ean_8","upc_a"]});
+            qrInterval.current=setInterval(async()=>{
+              if(!v||v.readyState<v.HAVE_ENOUGH_DATA||v.videoWidth===0)return;
+              try{
+                const codes=await detector.detect(v);
+                if(codes&&codes.length>0){
+                  const val=codes[0].rawValue.trim().toUpperCase();
+                  if(mode==="busca"){setBuscaChassi(val);}else{setDadosV(d=>({...d,chassi:val}));}
+                  showToast("✅ Chassi: "+val);stopQR();
+                }
+              }catch(e){}
+            },400);
+          } else {
+            // Fallback: jsQR via CDN
+            const loadAndScan=()=>{
+              if(!(window as any).jsQR){
+                const s=document.createElement("script");
+                s.src="https://cdnjs.cloudflare.com/ajax/libs/jsQR/1.4.0/jsQR.min.js";
+                s.onload=()=>startInterval();
+                s.onerror=()=>showToast("⚠️ Leitor QR indisponível — digite o chassi manualmente");
+                document.head.appendChild(s);
+              } else { startInterval(); }
+            };
+            const startInterval=()=>{
+              qrInterval.current=setInterval(()=>{
+                if(!v||v.readyState<v.HAVE_ENOUGH_DATA||v.videoWidth===0)return;
+                const c=document.createElement("canvas");c.width=v.videoWidth;c.height=v.videoHeight;
+                c.getContext("2d").drawImage(v,0,0,c.width,c.height);
+                try{
+                  const img=c.getContext("2d").getImageData(0,0,c.width,c.height);
+                  const code=(window as any).jsQR(img.data,img.width,img.height,{inversionAttempts:"attemptBoth"});
+                  if(code){const val=code.data.trim().toUpperCase();if(mode==="busca"){setBuscaChassi(val);}else{setDadosV(d=>({...d,chassi:val}));}showToast("✅ Chassi: "+val);stopQR();}
+                }catch(e){}
+              },400);
+            };
+            loadAndScan();
+          }
+        };
+
+        // Aguarda o vídeo ter frames reais antes de iniciar
+        v.addEventListener("playing",iniciarDeteccao,{once:true});
       })
       .catch(()=>{setQrMode(null);showToast("⚠️ Câmera indisponível — digite manualmente");});
   },[]);
@@ -433,7 +661,7 @@ export default function App(){
     const i=Object.values(respostas).filter(r=>r.cia==="I").length;
     const a=Object.values(respostas).filter(r=>r.cia==="A").length;
     const n=TOTAL-Object.values(respostas).filter(r=>r.cia!==null).length;
-    const sv=statusViatura(respostas);
+    const sv=statusViatura(respostas,secoes);
     const reg={...dadosV,fiscal:usuario?.nome||"",fiscalEmail:usuario?.email||"",
       concess:usuario?.concess||"",ccessCpf:usuario?.ccessCpf||"",
       ata:ataSel?.num||"",modelo:ataSel?.modelo||"",tipo:ataSel?.tipo||"",
@@ -441,13 +669,18 @@ export default function App(){
       finalizado:new Date().toISOString(),horaFim:new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}),
       total:TOTAL,conformes:c,irregulares:i,ausentes:a,naAvaliados:n,status:statusOverride||sv.label,
       sincronizado:false};
-    const key="sfc_cl_"+reg.chassi+"_"+Date.now();
+    // Se estiver editando, usa a mesma chave; caso contrário, cria nova
+    const key=editandoKey||("sfc_cl_"+reg.chassi+"_"+Date.now());
     localStorage.setItem(key,JSON.stringify(reg));
-    // Atualizar índice de chassis
     const idx=getChassiIdx();
     idx[reg.chassi]={fiscal:reg.fiscal,data:reg.data,contrato:reg.contrato,key};
     saveChassiIdx(idx);
-    setRegistros(prev=>[reg,...prev]);
+    if(editandoKey){
+      setRegistros(prev=>prev.map(r=>r.chassi===reg.chassi&&r.finalizado===reg.finalizado?reg:r));
+    }else{
+      setRegistros(prev=>[reg,...prev]);
+    }
+    setEditandoKey(null);
     return{reg,key};
   };
 
@@ -462,10 +695,10 @@ export default function App(){
   const gerarPDF=(reg,blank=false)=>{
     const d=reg,r=blank?{}:(reg.respostas||{}),f=blank?{}:(reg.fotos||{});
     const df=d.data?new Date(d.data+"T12:00:00").toLocaleDateString("pt-BR"):"—";
-    const sv=statusViatura(r);
     const tipoReg=d.tipo||"suv_grande";
     const cadeadosReg=ATAS.find(a=>a.num===d.ata)?.cadeados||false;
     const secsReg=montarSecoes(tipoReg,cadeadosReg);
+    const sv=statusViatura(r,secsReg);
     let itHtml="";
     secsReg.forEach(sec=>{
       itHtml+=`<tr><td colspan="5" style="background:#0D1B2A;color:#E8B84B;font-weight:700;font-size:9px;padding:4px 7px;text-transform:uppercase">${sec.label}</td></tr>`;
@@ -550,7 +783,7 @@ ${obsGeral}
     const rows=regs.map(r=>{
       const tipoR=r.tipo||"suv_grande";const cadR=ATAS.find(a=>a.num===r.ata)?.cadeados||false;
       const secs=montarSecoes(tipoR,cadR);
-      const pend=secs.flatMap(s=>s.itens.filter(i=>r.respostas?.[i.cod]?.cia==="I"||r.respostas?.[i.cod]?.cia==="A").map(i=>`${i.cod}:${r.respostas[i.cod].cia}${r.respostas[i.cod].obs?" ("+r.respostas[i.cod].obs+")":""}`)).join(" | ");
+      const pend=secs.flatMap(s=>s.itens.filter(i=>!i.naoBloqueante&&(r.respostas?.[i.cod]?.cia==="I"||r.respostas?.[i.cod]?.cia==="A")).map(i=>`${i.cod}:${r.respostas[i.cod].cia}${r.respostas[i.cod].obs?" ("+r.respostas[i.cod].obs+")":""}`)).join(" | ");
       return[r.chassi,r.contrato,r.ata||"",r.modelo||"",r.tipo||"",r.fiscal,r.fiscalEmail||"",r.destinatario,r.data,r.horaInicio||"",r.horaFim||"",r.placa,r.cor,r.hodometro,r.empenho||"",r.status,r.conformes,r.irregulares,r.ausentes,r.naAvaliados,r.sincronizado?"Sim":"Não (offline)",pend].map(v=>`"${(v||"").toString().replace(/"/g,'""')}"`).join(",");
     });
     const csv="\uFEFF"+[header.join(","),...rows].join("\n");
@@ -600,8 +833,8 @@ ${obsGeral}
 
   // ── RESUMO ──
   if(showResumo){
-    const sv=statusViatura(respostas);
-    const pendentes=secoes.flatMap(s=>s.itens.filter(i=>respostas[i.cod]?.cia==="I"||respostas[i.cod]?.cia==="A").map(i=>({...i,resp:respostas[i.cod]})));
+    const sv=statusViatura(respostas,secoes);
+    const pendentes=secoes.flatMap(s=>s.itens.filter(i=>!i.naoBloqueante&&(respostas[i.cod]?.cia==="I"||respostas[i.cod]?.cia==="A")).map(i=>({...i,resp:respostas[i.cod]})));
     const naoAval=TOTAL-Object.values(respostas).filter(r=>r.cia!==null).length;
     return(<div style={{...st.wrap,padding:14,paddingBottom:80}}>
       <div style={st.toast(toast.show)}>{toast.msg}</div>
@@ -633,11 +866,10 @@ ${obsGeral}
         <p style={{fontSize:12,color:"#1E40AF",lineHeight:1.5}}>✍️ <strong>Assinaturas serão colhidas no final do dia</strong> na aba <strong>Lote</strong>.</p>
         {offlineAlert&&<p style={{fontSize:11,color:AMBER,marginTop:4,fontWeight:700}}>📴 Offline — checklist será sincronizado quando houver conexão.</p>}
       </div>
-      <button style={st.btn(GREEN,true)} onClick={async()=>{
-        const{reg,key}=salvarLocal();
+      <button style={st.btn(GREEN,true)} onClick={()=>{
+        salvarLocal();
         setShowResumo(false);setTab("novo");setRespostas({});setFotos({});setAtaSel(null);setStatusOverride(null);setFotoChassi(null);setDadosV({contrato:"",chassi:"",placa:"",cor:"",hodometro:"",data:hoje,destinatario:"",empenho:"",obsGeral:"",horaInicio:""});
         showToast("💾 Checklist salvo!");
-        if(navigator.onLine){const ok=await sincronizarSharePoint(reg);if(ok){const s=JSON.parse(localStorage.getItem(key));s.sincronizado=true;localStorage.setItem(key,JSON.stringify(s));showToast("☁️ Sincronizado com SharePoint!");}}
       }}>💾 Salvar Checklist</button>
       <button style={{...st.btn(GRAY,true),marginTop:5}} onClick={()=>setShowResumo(false)}>← Voltar ao checklist</button>
     </div>);}
@@ -677,11 +909,15 @@ ${obsGeral}
         <div style={st.ct}>
           Selecionar Ata de Registro de Preços
           <button style={{...st.btn(NAVY,false),padding:"5px 9px",fontSize:10}} onClick={()=>{
-            const keys=Object.keys(localStorage).filter(k=>k.startsWith("sfc_cl_")).sort().reverse();
+            const keys=Object.keys(localStorage).filter(k=>k.startsWith("sfc_cl_"));
             if(!keys.length){showToast("⚠️ Nenhum registro anterior");return;}
+            // Pegar o mais recente pelo timestamp no final da chave
+            keys.sort((a,b)=>parseInt(b.split("_").pop()||"0")-parseInt(a.split("_").pop()||"0"));
             const u=JSON.parse(localStorage.getItem(keys[0]));
-            setDadosV(d=>({...d,contrato:u.contrato||"",cor:u.cor||"",destinatario:u.destinatario||""}));
-            showToast("↩ Dados carregados");
+            const ataAnterior=ATAS.find(a=>a.num===u.ata);
+            if(ataAnterior)setAtaSel(ataAnterior);
+            setDadosV(d=>({...d,contrato:u.contrato||""}));
+            showToast("↩ Último checklist carregado");
           }}>↩ Repetir</button>
         </div>
         <div style={{display:"grid",gap:6,maxHeight:300,overflowY:"auto",paddingRight:4}}>
@@ -784,7 +1020,7 @@ ${obsGeral}
         const dup=verificarChassi(dadosV.chassi);
         if(dup&&!window.confirm(dup+"\n\nDeseja prosseguir mesmo assim?"))return;
         if(!dadosV.horaInicio)setDadosV(d=>({...d,horaInicio:new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}));
-        setRespostas({});setFotos({});setTab("insp");showToast("▶ Vistoria iniciada — "+ataSel.modelo);
+        setRespostas({});setFotos({});setTab("insp");window.scrollTo(0,0);showToast("▶ Vistoria iniciada — "+ataSel.modelo);
       }}>▶ Iniciar Vistoria</button>
     </div>)}
 
@@ -854,10 +1090,10 @@ ${obsGeral}
       {filtrarRegistros().length===0?(<div style={{textAlign:"center",padding:"34px 14px",color:GRAY}}><div style={{fontSize:36,marginBottom:9}}>🔍</div><p>Nenhum registro encontrado</p></div>):filtrarRegistros().map((reg,i)=>{
         const df=reg.data?new Date(reg.data+"T12:00:00").toLocaleDateString("pt-BR"):"—";
         const tp=reg.irregulares>0||reg.ausentes>0;
-        const sv=statusViatura(reg.respostas||{});
         const ataReg=ATAS.find(a=>a.num===reg.ata);
         const cadReg=ataReg?.cadeados||false;
         const secsReg=montarSecoes(reg.tipo||"suv_grande",cadReg);
+        const sv=statusViatura(reg.respostas||{},secsReg);
         return(<div key={i} style={{background:"#FFF",borderRadius:8,padding:12,marginTop:7,borderLeft:`4px solid ${tp?AMBER:reg.sincronizado===false?BLUE:GOLD}`,boxShadow:"0 1px 4px rgba(0,0,0,.07)"}}>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
             <div style={{fontSize:13,fontWeight:800,fontFamily:"monospace",marginBottom:3}}>🚔 {reg.chassi}</div>
@@ -876,13 +1112,38 @@ ${obsGeral}
             <span style={st.bdg("#991B1B",RED2)}>✕ {reg.ausentes} A</span>
             {reg.naAvaliados>0&&<span style={st.bdg("#374151",GRAY3)}>? {reg.naAvaliados} N/A</span>}
           </div>
-          {reg.respostas&&secsReg.flatMap(s=>s.itens.filter(item=>reg.respostas[item.cod]?.cia==="I"||reg.respostas[item.cod]?.cia==="A").map(item=>{const rp=reg.respostas[item.cod];return(<div key={item.cod} style={{background:rp.cia==="I"?AMBER2:RED2,borderRadius:4,padding:"6px 9px",marginTop:4,fontSize:11,color:rp.cia==="I"?"#78350F":"#991B1B"}}><strong style={{display:"block",marginBottom:1}}>{rp.cia==="I"?"⚠️ IRREGULAR":"✕ AUSENTE"} — {item.label}</strong>{rp.obs&&<span style={{fontSize:10}}>📝 {rp.obs}</span>}</div>);}))}
+          {reg.respostas&&secsReg.flatMap(s=>s.itens.filter(item=>!item.naoBloqueante&&(reg.respostas[item.cod]?.cia==="I"||reg.respostas[item.cod]?.cia==="A")).map(item=>{const rp=reg.respostas[item.cod];return(<div key={item.cod} style={{background:rp.cia==="I"?AMBER2:RED2,borderRadius:4,padding:"6px 9px",marginTop:4,fontSize:11,color:rp.cia==="I"?"#78350F":"#991B1B"}}><strong style={{display:"block",marginBottom:1}}>{rp.cia==="I"?"⚠️ IRREGULAR":"✕ AUSENTE"} — {item.label}</strong>{rp.obs&&<span style={{fontSize:10}}>📝 {rp.obs}</span>}</div>);}))}
           <div style={{display:"flex",gap:6,marginTop:9}}>
             <button style={{...st.btn(GOLD,false),flex:1,padding:"8px 11px",fontSize:11}} onClick={()=>gerarPDF(reg)}>📄 Reimprimir PDF</button>
-            {reg.sincronizado===false&&navigator.onLine&&<button style={{...st.btn(BLUE,false),flex:1,padding:"8px 11px",fontSize:11}} onClick={async()=>{
-              const ok=await sincronizarSharePoint(reg);
-              if(ok){const keys=Object.keys(localStorage).filter(k=>k.startsWith("sfc_cl_")&&localStorage.getItem(k).includes(reg.chassi));if(keys[0]){const s=JSON.parse(localStorage.getItem(keys[0]));s.sincronizado=true;localStorage.setItem(keys[0],JSON.stringify(s));setRegistros(prev=>prev.map(r=>r.chassi===reg.chassi?{...r,sincronizado:true}:r));showToast("☁️ Sincronizado!");}}
-            }}>☁️ Sincronizar</button>}
+            <button style={{...st.btn(NAVY2,false),padding:"8px 11px",fontSize:11}} onClick={()=>{
+              // Carregar dados do registro para edição
+              const ataReg2=ATAS.find(a=>a.num===reg.ata);
+              if(ataReg2)setAtaSel(ataReg2);
+              setDadosV({contrato:reg.contrato||"",chassi:reg.chassi||"",placa:reg.placa||"",cor:reg.cor||"",hodometro:reg.hodometro||"",data:reg.data||hoje,destinatario:reg.destinatario||"",empenho:reg.empenho||"",obsGeral:reg.obsGeral||"",horaInicio:reg.horaInicio||""});
+              setRespostas(reg.respostas||{});
+              setFotos(reg.fotos||{});
+              setFotoChassi(reg.fotoChassi||null);
+              setStatusOverride(reg.status||null);
+              // Guardar a chave do registro sendo editado
+              const keys=Object.keys(localStorage).filter(k=>k.startsWith("sfc_cl_"));
+              const key=keys.find(k=>{try{const r=JSON.parse(localStorage.getItem(k));return r.chassi===reg.chassi&&r.finalizado===reg.finalizado;}catch{return false;}});
+              setEditandoKey(key||null);
+              setTab("insp");window.scrollTo(0,0);
+              showToast("✏️ Editando checklist — "+reg.chassi);
+            }}>✏️</button>
+            <button style={{...st.btn(RED,false),padding:"8px 11px",fontSize:11}} onClick={()=>{
+              if(!window.confirm("Excluir este checklist? Esta ação não pode ser desfeita."))return;
+              const keys=Object.keys(localStorage).filter(k=>k.startsWith("sfc_cl_"));
+              const key=keys.find(k=>{try{const r=JSON.parse(localStorage.getItem(k));return r.chassi===reg.chassi&&r.finalizado===reg.finalizado;}catch{return false;}});
+              if(key){
+                localStorage.removeItem(key);
+                const idx=getChassiIdx();
+                delete idx[reg.chassi];
+                saveChassiIdx(idx);
+              }
+              setRegistros(prev=>prev.filter(r=>!(r.chassi===reg.chassi&&r.finalizado===reg.finalizado)));
+              showToast("🗑️ Checklist excluído");
+            }}>🗑️</button>
           </div>
         </div>);
       })}
@@ -906,8 +1167,16 @@ ${obsGeral}
         <div style={{width:20,height:20,borderRadius:4,border:`2px solid ${loteSet.has(i)?NAVY:GRAY2}`,background:loteSet.has(i)?NAVY:CREAM,color:"#FFF",cursor:"pointer",display:"flex",alignItems:"center",justifyContent:"center",fontSize:11,flexShrink:0}} onClick={()=>setLoteSet(prev=>{const n=new Set(prev);n.has(i)?n.delete(i):n.add(i);return n;})}>{loteSet.has(i)?"✔":""}</div>
         <div style={{flex:1}}>
           <div style={{fontSize:12,fontWeight:800,fontFamily:"monospace",color:NAVY}}>{reg.chassi}</div>
-          <div style={{fontSize:10,color:GRAY}}>{reg.ata||reg.contrato||"—"} · {reg.modelo||"—"} · {reg.data?new Date(reg.data+"T12:00:00").toLocaleDateString("pt-BR"):"—"} · {reg.irregulares+reg.ausentes>0?"⚠️ Pend.":reg.sincronizado===false?"📴 Offline":"✅ OK"}</div>
+          <div style={{fontSize:10,color:GRAY}}>{reg.ata||reg.contrato||"—"} · {reg.modelo||"—"} · {reg.data?new Date(reg.data+"T12:00:00").toLocaleDateString("pt-BR"):"—"} · {reg.irregulares+reg.ausentes>0?"⚠️ Pend.":"✅ OK"}</div>
         </div>
+        <button style={{...st.btn(RED,false),padding:"5px 8px",fontSize:10,marginTop:0}} onClick={()=>{
+          if(!window.confirm("Excluir este checklist?"))return;
+          const keys=Object.keys(localStorage).filter(k=>k.startsWith("sfc_cl_"));
+          const key=keys.find(k=>{try{const r=JSON.parse(localStorage.getItem(k));return r.chassi===reg.chassi&&r.finalizado===reg.finalizado;}catch{return false;}});
+          if(key){localStorage.removeItem(key);const idx=getChassiIdx();delete idx[reg.chassi];saveChassiIdx(idx);}
+          setRegistros(prev=>prev.filter(r=>!(r.chassi===reg.chassi&&r.finalizado===reg.finalizado)));
+          showToast("🗑️ Excluído");
+        }}>🗑️</button>
       </div>))}
       {/* ASSINATURAS FINAIS */}
       <div style={{...st.card,marginTop:8}}>
@@ -923,19 +1192,6 @@ ${obsGeral}
         for(const i of loteSet){await new Promise(r=>setTimeout(r,700));gerarPDF({...loteRegs[i],assinFiscal,assinConcess});}
         setTimeout(()=>showToast(`✅ ${loteSet.size} PDFs gerados!`),900);
       }}>📥 Baixar PDFs com Assinaturas</button>
-      {navigator.onLine&&registros.filter(r=>!r.sincronizado).length>0&&(
-        <button style={{...st.btn(BLUE,true),marginTop:6}} onClick={async()=>{
-          const pending=registros.filter(r=>!r.sincronizado);
-          showToast(`☁️ Sincronizando ${pending.length} registros...`);
-          let ok=0;
-          for(const reg of pending){
-            const synced=await sincronizarSharePoint(reg);
-            if(synced){const key=Object.keys(localStorage).find(k=>k.startsWith("sfc_cl_")&&localStorage.getItem(k).includes(reg.chassi));if(key){const s=JSON.parse(localStorage.getItem(key));s.sincronizado=true;localStorage.setItem(key,JSON.stringify(s));ok++;}}
-          }
-          setRegistros(prev=>prev.map(r=>({...r,sincronizado:true})));
-          showToast(`☁️ ${ok} registros sincronizados!`);
-        }}>☁️ Sincronizar todos pendentes ({registros.filter(r=>!r.sincronizado).length})</button>
-      )}
     </div>)}
   </div>);
 }
